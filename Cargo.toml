@@ -1,0 +1,28 @@
+[package]
+name = "axum_rbac_backend"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+anyhow = "1.0.102"
+argon2 = "0.5.3"
+axum = "0.7"
+base64 = "0.22.1"
+chrono = { version = "0.4.43", features = ["serde", "clock"] }
+dotenvy = "0.15.7"
+hex = "0.4.3"
+jsonwebtoken = "10.3.0"
+password-hash = "0.5.0"
+rand = "0.8"
+
+rand_core = "0.10.0"
+serde = { version = "1.0.228", features = ["derive"] }
+serde_json = "1.0.149"
+sha2 = "0.10.9"
+sqlx = { version = "0.8.6", features = ["runtime-tokio-rustls", "postgres", "uuid", "chrono"] }
+thiserror = "2.0.18"
+tokio = { version = "1.49.0", features = ["full"] }
+tower-http = { version = "0.6.8", features = ["cors", "trace"] }
+tracing = "0.1.44"
+tracing-subscriber = { version = "0.3.22", features = ["env-filter"] }
+uuid = { version = "1.21.0", features = ["v4", "serde"] }
